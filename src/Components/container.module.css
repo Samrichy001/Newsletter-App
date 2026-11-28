@@ -1,0 +1,43 @@
+.box {
+  display: flex;
+  width: 850px;
+  min-height: 80vh;
+  background-color: white;
+  margin: 0 auto;
+  margin-top: 50px;
+  border-radius: 20px;
+}
+.images {
+  order: 2;
+  display: block;
+}
+
+.texts {
+  order: 1;
+}
+@media (max-width: 768px) {
+  .box {
+    width: 100%;
+    max-width: 100%;
+    flex-direction: column;
+    min-height: 0;
+    margin: 0;
+    border-radius: 0;
+  }
+
+  .images {
+    flex-direction: column;
+    width: 100%;
+    order: -1;
+    padding: 0;
+    margin: 0;
+  }
+
+  .pics {
+    width: 100%;
+  }
+
+  .texts {
+    margin: 20px;
+  }
+}

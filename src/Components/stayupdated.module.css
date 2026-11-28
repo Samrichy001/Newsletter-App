@@ -1,0 +1,84 @@
+@font-face {
+  font-family: "Roboto";
+  src: url("../assets/fonts/Roboto-Bold.ttf") format("true type");
+  font-weight: 100 900;
+  font-style: normal;
+}
+
+.body {
+  margin: 100px 0px 20px 20px;
+  font-family: "Roboto-Bold", sans-serif;
+}
+
+.headtext {
+  color: hsl(234, 29%, 20%);
+  font-size: larger;
+}
+
+.lists {
+  margin-top: 50px;
+}
+
+.parags {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.listContainer {
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+.forms {
+  color: hsl(234, 29%, 20%);
+  font-size: 13px;
+}
+
+.inputField {
+  width: 100%;
+  margin: 0;
+}
+
+.label {
+  width: 95%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0;
+}
+
+.firstInput {
+  width: 90%;
+  margin-top: 10px;
+  padding: 15px 10px 15px 10px;
+  border-radius: 5px;
+  border-color: hsl(0, 0%, 58%);
+  margin-bottom: 10px;
+  border-width: 1px;
+}
+
+.inputError {
+  width: 90%;
+  border: 1px solid red;
+  outline: none;
+  padding: 15px 10px 15px 10px;
+  border-radius: 5px;
+  background-color: rgba(255, 77, 77, 0.2);
+}
+
+.secondInput {
+  width: 95%;
+  margin-top: 10px;
+  padding: 15px 10px 15px 10px;
+  border-radius: 5px;
+  background-color: hsl(234, 29%, 20%);
+  color: white;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+  .body {
+    margin: 0;
+  }
+}

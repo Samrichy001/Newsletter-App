@@ -1,0 +1,20 @@
+body {
+  background-color: hsl(235, 18%, 26%);
+  display: flex;
+  align-items: center; /* Centers content vertically */
+  justify-content: center; /* Centers content horizontally */
+  min-height: 100vh; /* Takes up 100% of the viewport height */
+  margin: 0; /* Removes default margin */
+  padding: 0; /* Removes default padding */
+}
+
+@media (max-width: 768px) {
+  body {
+    min-height: 60vh;
+    max-width: 100%;
+    align-items: normal;
+    justify-content: normal; /* Aligns content to the top on smaller screens */
+    margin: 0; /* Removes default margin */
+    background-color: white;
+  }
+}

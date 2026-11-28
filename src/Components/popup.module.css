@@ -1,0 +1,63 @@
+@font-face {
+  font-family: "Roboto";
+  src: url("../assetss/fonts/Roboto-Bold.ttf") format("true type");
+  font-weight: 100 900;
+  font-style: normal;
+}
+
+.container {
+  background-color: white;
+  width: 300px;
+  padding: 30px;
+  font-family: "Roboto-Bold", sans-serif;
+  border-radius: 20px;
+}
+
+h1 {
+  font-size: 40px;
+  color: hsl(234, 29%, 20%);
+}
+
+.image {
+  width: 50px;
+}
+
+p {
+  font-size: 15px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  color: white;
+  background-color: hsl(234, 29%, 20%);
+  font-weight: bold;
+  border: none;
+}
+
+@media (max-width: 768px) {
+  .container {
+    max-width: 100%;
+    min-height: 100%;
+    height: auto;
+    width: auto;
+    border-radius: 0px;
+    margin-top: 150px;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+
+  p {
+    font-size: 13px;
+  }
+
+  button {
+    margin-top: 290px;
+    padding: 15px;
+    font-size: 14px;
+    width: 100%;
+  }
+}
