@@ -37,13 +37,12 @@ Users should be able to:
 
 ### Screenshot
 
-![Desktop preview](./screenshots/desktop-preview.png)
+![Desktop preview](https://github.com/Samrichy001/Newsletter-App/blob/master/src/assets/Screenshot%202026-11-29%20180608.png)
 
 ### Links
 
-- Live Site URL: [Add your deployed URL here]
-- Solution URL: [Add your Frontend Mentor solution URL]
-
+- Live Site URL: https://newsletter-app-z187.netlify.app
+- Solution URL: https://www.frontendmentor.io/challenges/newsletter-signup-form-with-success-message-3FC1AZbNrv?tab=submit
 ## Built With
 
 - [React](https://react.dev/) — component-based UI
@@ -76,6 +75,65 @@ Users should be able to:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/your-username/newsletter-signup.git
+   git clone https://github.com/Samrichy001/newsletter-signup.git
    cd newsletter-signup
    ```
+
+## Project Structure
+src/
+├── App.jsx                     # Root component; toggles form ↔ popup
+├── App.css                     # Global styles (page background)
+├── assets/                     # SVG illustrations and icons
+│   ├── illustration-sign-up-desktop.svg
+│   ├── illustration-sign-up-mobile.svg
+│   ├── illustration-sign-up-tablet.svg
+│   ├── icon-list.svg
+│   └── fonts/Roboto-Bold.ttf
+└── Components/
+    ├── Container.jsx           # Two-column layout wrapper
+    ├── container.module.css
+    ├── Image.jsx               # Responsive illustration switcher
+    ├── image.module.css
+    ├── stayUpdated.jsx         # Form, validation, and submit logic
+    ├── stayupdated.module.css
+    ├── Popup.jsx               # Success message screen
+    ├── popup.module.css
+    ├── Error.jsx               # Inline validation message
+    └── error.module.css
+
+  ## How It Works
+1. State lives in App.jsx — mail (the email string) and
+showPopup (whether the success screen is visible) are the two
+pieces of shared state.
+
+2. StayUpdated.jsx handles validation — on submit, the email is
+tested against a regex:
+
+Empty → error
+
+Fails the regex → error
+
+Valid → showPopup becomes true
+
+3. App.jsx conditionally renders either the form
+(<Container>) or the success screen (<Popup>) based on
+showPopup.
+
+4. Responsive illustration — Image.jsx renders all three
+illustrations, and CSS media queries at max-width: 768px hide/show
+the appropriate one.
+
+## What I Learned
+Structuring a multi-component React app with scoped CSS Modules
+
+Lifting state up so sibling components (Container ↔ Popup) can
+share it
+
+Handling form validation without native required (using
+noValidate + a custom regex)
+
+Swapping images responsively without JavaScript
+
+## Author
+Frontend Mentor — @ySamrichy001
+GitHub — @Samrichy001
